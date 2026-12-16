@@ -242,7 +242,29 @@ architekturę funkcjonalną, sposób realizacji,
 wybrane wyniki testów oraz zakres odpowiedzialności
 autora.
 
-## 14. Autor
+## 14. Video Demonstration
+
+A practical document-processing workflow using
+ProjectViewer and Medical Data Extractor.
+
+### 15. Demonstration Results
+
+- 4 synthetic medical PDF documents processed
+- 25 records extracted
+- 22 records marked as OK
+- 3 records flagged for manual review
+- Structured Excel output generated
+
+[▶ Watch the video demonstration](https://drive.google.com/file/d/1Y46jP-OhAit5jt2ahH9pVVMHhucb-VSI/view?usp=sharing)
+
+All medical data used in this demonstration is synthetic.
+No real patient data is processed or disclosed.
+
+## 16. Technical Documentation
+
+[Technical documentation and test scenarios (PL)](docs/Technical_Documentation_PL.pdf)
+
+## 17. Autor
 
 **Artem Orlov**
 

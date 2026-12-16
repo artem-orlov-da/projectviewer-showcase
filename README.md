@@ -242,29 +242,30 @@ architekturę funkcjonalną, sposób realizacji,
 wybrane wyniki testów oraz zakres odpowiedzialności
 autora.
 
-## 14. Video Demonstration
+## 14. Demonstracja wideo
 
-A practical document-processing workflow using
-ProjectViewer and Medical Data Extractor.
+Demonstracja działania ProjectViewer w połączeniu
+z Medical Data Extractor.
 
-### 15. Demonstration Results
+### Prezentowane funkcjonalności
 
-- 4 synthetic medical PDF documents processed
-- 25 records extracted
-- 22 records marked as OK
-- 3 records flagged for manual review
-- Structured Excel output generated
+- zarządzanie i przeglądanie dokumentacji PDF,
+- przeglądanie rysunków technicznych i ich rewizji,
+- interaktywna wizualizacja modeli 3D (U3D),
+- automatyczny obrót modeli i generowanie miniatur,
+- obsługa wielu modeli 3D w jednym pliku PDF,
+- wykrywanie błędów w plikach PDF.
 
-[▶ Watch the video demonstration](https://drive.google.com/file/d/1Y46jP-OhAit5jt2ahH9pVVMHhucb-VSI/view?usp=sharing)
+[▶ Zobacz demonstrację wideo](https://drive.google.com/file/d/1Y46jP-OhAit5jt2ahH9pVVMHhucb-VSI/view?usp=sharing)
 
-All medical data used in this demonstration is synthetic.
-No real patient data is processed or disclosed.
+Dane medyczne są syntetyczne. Modele 3D oraz
+dokumentacja techniczna pochodzą z zestawu testowego.
 
-## 16. Technical Documentation
+## 15. Dokumentacja techniczna
 
-[Technical documentation and test scenarios (PL)](docs/Technical_Documentation_PL.pdf)
+[Dokumentacja techniczna i scenariusze testowe (PDF)](docs/Technical_Documentation_PL.pdf)
 
-## 17. Autor
+## 16. Autor
 
 **Artem Orlov**
 

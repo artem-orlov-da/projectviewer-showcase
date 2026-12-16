@@ -263,7 +263,7 @@ dokumentacja techniczna pochodzą z zestawu testowego.
 
 ## 15. Dokumentacja techniczna
 
-[Dokumentacja techniczna i scenariusze testowe (PDF)](docs/Technical_Documentation_PL.pdf)
+[Dokumentacja techniczna i scenariusze testowe (PDF)](docs/Dokumentacja%20techniczna.pdf)
 
 ## 16. Autor
 
